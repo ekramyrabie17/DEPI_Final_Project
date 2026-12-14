@@ -145,7 +145,7 @@ DEPI_Final_Project/
 
 ## 👥 Team Members
 
-1. **Ekramy Rabie**
+1. Ekramy Rabie
 2. Mohamed Khaled
 3. Joya Sabry
 4. Mariam Atef
@@ -157,7 +157,7 @@ DEPI_Final_Project/
 
 **Project:** Final Project
 
-**Domain:** Data Analysis & Machine Learning
+**Domain:** Data Scientist
 
 ---
 
